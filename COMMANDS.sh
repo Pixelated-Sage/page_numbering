@@ -1,0 +1,21 @@
+#!/bin/bash
+# Quick Command Cheatsheet
+
+echo "🚀 PAGE NUMBERING TOOL - QUICK COMMANDS"
+echo ""
+echo "1️⃣  SETUP (run once):"
+echo "    ./setup.sh"
+echo ""
+echo "2️⃣  COPY YOUR IMAGES:"
+echo "    cp /your/path/*.jpg input/"
+echo ""
+echo "3️⃣  PROCESS:"
+echo "    ./process_pages.py"
+echo ""
+echo "4️⃣  CHECK OUTPUT:"
+echo "    ls output/"
+echo ""
+echo "📝 MANUAL INSTALL (if setup.sh fails):"
+echo "    sudo pacman -S python python-pillow"
+echo "    wget https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat-Regular.ttf"
+echo ""

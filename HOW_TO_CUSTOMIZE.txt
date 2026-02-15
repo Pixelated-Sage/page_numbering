@@ -1,0 +1,123 @@
+═══════════════════════════════════════════════════════════
+  HOW TO CUSTOMIZE YOUR PAGE NUMBERING
+═══════════════════════════════════════════════════════════
+
+📂 STEP 1: Open the script for editing
+───────────────────────────────────────────────────────────
+nano process_pages_customizable.py
+
+OR use your favorite editor:
+code process_pages_customizable.py    # VS Code
+gedit process_pages_customizable.py   # GNOME
+kate process_pages_customizable.py    # KDE
+
+
+📝 STEP 2: Find the settings section (top of file)
+───────────────────────────────────────────────────────────
+Look for this section (lines 11-27):
+
+# ========================================
+# CUSTOMIZE THESE SETTINGS
+# ========================================
+
+
+🎨 STEP 3: Change what you need
+───────────────────────────────────────────────────────────
+
+CURRENT SETTINGS (already updated):
+✓ BG_COLOR = "#666666"          ← Background is now #666666
+✓ TEXT_COLOR = "#FFFFFF"        ← White text
+✓ FONT_SIZE = 24                ← 24pt font
+
+MOST COMMON CHANGES:
+
+1. To match exact gray color from your image:
+   BG_COLOR = "#424242"    # Try this if #666666 too light
+   BG_COLOR = "#4A4A4A"    # Or this
+   BG_COLOR = "#3E3E3E"    # Or this
+
+2. Make text bigger/smaller:
+   FONT_SIZE = 28          # Bigger
+   FONT_SIZE = 20          # Smaller
+
+3. Make covering rectangle bigger:
+   RECT_WIDTH = 100        # Wider
+   RECT_HEIGHT = 50        # Taller
+
+4. Adjust position from bottom:
+   DISTANCE_FROM_BOTTOM = 5    # Closer to bottom
+   DISTANCE_FROM_BOTTOM = 15   # More space
+
+5. Move text slightly (if not centered perfectly):
+   TEXT_OFFSET_X = 2       # Move 2px right
+   TEXT_OFFSET_Y = -1      # Move 1px up
+
+
+💾 STEP 4: Save and exit
+───────────────────────────────────────────────────────────
+Ctrl+O, Enter, Ctrl+X    (in nano)
+Or just save in your editor
+
+
+🧹 STEP 5: Clear old outputs
+───────────────────────────────────────────────────────────
+rm output/*
+
+
+▶️  STEP 6: Run the customized script
+───────────────────────────────────────────────────────────
+./process_pages_customizable.py
+
+
+🔍 STEP 7: Check the results
+───────────────────────────────────────────────────────────
+# View first output image
+xdg-open output/1.jpg
+
+# Or browse the folder
+nautilus output/    # GNOME
+dolphin output/     # KDE
+
+
+🔄 STEP 8: Repeat if needed
+───────────────────────────────────────────────────────────
+Not perfect? Go back to STEP 1 and adjust settings!
+
+
+═══════════════════════════════════════════════════════════
+  QUICK TIP: Test on a few images first!
+═══════════════════════════════════════════════════────════
+
+# Keep only 3 images in input folder
+mkdir temp_backup
+mv input/{4..207}.jpg temp_backup/
+
+# Test the script
+./process_pages_customizable.py
+
+# Check results
+xdg-open output/
+
+# If good, process all
+mv temp_backup/* input/
+rm output/*
+./process_pages_customizable.py
+
+
+═══════════════════════════════════════════════════════════
+  CURRENT FILES IN YOUR FOLDER
+═══════════════════════════════════════════════════════════
+
+process_pages_customizable.py  ← USE THIS ONE! (all settings)
+process_pages_fixed.py          ← Old version (basic)
+CUSTOMIZATION_GUIDE.md          ← Detailed guide
+QUICK_SETTINGS.txt              ← Settings reference
+README.md                       ← Full documentation
+
+
+═══════════════════════════════════════════════════════════
+  NEED HELP?
+═══════════════════════════════════════════════════════════
+
+See CUSTOMIZATION_GUIDE.md for detailed examples!
+See QUICK_SETTINGS.txt for common color codes!

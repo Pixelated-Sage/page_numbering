@@ -1,0 +1,76 @@
+##############################################
+# QUICK SETTINGS REFERENCE
+# Copy these lines into your script to change settings quickly
+##############################################
+
+# === MOST COMMON CHANGES ===
+
+# Exact color from your image (#666666)
+BG_COLOR = "#666666"
+
+# Make text bigger
+FONT_SIZE = 28
+
+# Make text smaller  
+FONT_SIZE = 20
+
+# Make rectangle bigger to cover more
+RECT_WIDTH = 100
+RECT_HEIGHT = 50
+
+# Make rectangle smaller
+RECT_WIDTH = 60
+RECT_HEIGHT = 30
+
+# Move position up (less space from bottom)
+DISTANCE_FROM_BOTTOM = 5
+
+# Move position down (more space)
+DISTANCE_FROM_BOTTOM = 20
+
+# Position in bottom-right corner instead of center
+HORIZONTAL_CENTER = False
+DISTANCE_FROM_LEFT = 950  # Adjust based on your image width
+
+# Position in bottom-left corner
+HORIZONTAL_CENTER = False
+DISTANCE_FROM_LEFT = 20
+
+##############################################
+# COLOR CODES CHEAT SHEET
+##############################################
+
+# Grays (for background)
+"#000000"  # Pure black
+"#1A1A1A"  # Almost black
+"#333333"  # Very dark gray
+"#424242"  # Dark gray (might match your bar)
+"#666666"  # Medium gray (current setting)
+"#808080"  # Mid gray
+"#999999"  # Light gray
+"#CCCCCC"  # Very light gray
+"#FFFFFF"  # Pure white
+
+# Common text colors
+"#FFFFFF"  # White (current)
+"#000000"  # Black
+"#FF0000"  # Red
+"#0000FF"  # Blue
+"#00FF00"  # Green
+"#FFFF00"  # Yellow
+"#FFD700"  # Gold
+
+##############################################
+# TESTING WORKFLOW
+##############################################
+
+# 1. Clear outputs
+rm output/*
+
+# 2. Run script
+./process_pages_customizable.py
+
+# 3. Check first image
+xdg-open output/1.jpg
+
+# 4. If not perfect, adjust settings and repeat from step 1
